@@ -134,11 +134,11 @@ MjLibで言う手牌とは副露牌を含まない
       "main": 2000
       "sub": 1000
     },
-    yakus: [
+    "yakus": [
       { "id": 19, "han": 1, "name": "一気通貫" },
       { "id": 50, "han": 2, "name": "ドラ" }
     ],
-    fus: [
+    "fus": [
       { "id": 0, "value": 20, "name": "副底" },
       { "id": 5, "value": 2, "name": "自摸" },
       { "id": 14, "value": 3, "name": "中張暗刻" }
