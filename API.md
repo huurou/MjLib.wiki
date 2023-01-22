@@ -95,7 +95,7 @@ MjLibで言う手牌とは副露牌を含まない
 - rules: 対局ルール
 ```json
 {
-  "hand": { "man": "456", "pin": "123456", "sou": "33" },
+  "hand": { "man": "444", "pin": "123456", "sou": "33" },
   "winTile": { "man": "4" },
   "melds": [
     {
@@ -125,3 +125,24 @@ MjLibで言う手牌とは副露牌を含まない
     - id: ID
     - value: 符の値
     - name: 符の種類
+```json
+{
+  "result": {
+    "fu": 30
+    "han": 3
+    "score": {
+      "main": 2000
+      "sub": 1000
+    },
+    yakus: [
+      { "id": 19, "han": 1, "name": "一気通貫" },
+      { "id": 50, "han": 2, "name": "ドラ" }
+    ],
+    fus: [
+      { "id": 0, "value": 20, "name": "副底" },
+      { "id": 5, "value": 2, "name": "自摸" },
+      { "id": 14, "value": 3, "name": "中張暗刻" }
+    ]
+  }
+}
+```
