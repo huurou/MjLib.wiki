@@ -148,8 +148,8 @@ MjLibで言う手牌とは副露牌を含まない
 ```
 
 ## エラー
-'''json
+```json
 {
   "error": "error message"
 }
-'''
+```
