@@ -88,9 +88,9 @@ manは萬子 pinは筒子 souは索子 honorは字牌を表す
 入力
 - hand: 手牌
 - winTile: アガリ牌
-- melds: 副露 省略可
+- melds: 副露
 - doraIndicators: ドラ表示牌
-- uradoraIndicators: 裏ドラ表示牌 省略可
+- uradoraIndicators: 裏ドラ表示牌
 - situation: あがった時の状況
 - rules: 対局ルール
 ```json
